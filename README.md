@@ -33,7 +33,7 @@
 
 **Treinamento.** Passei por duas guildas: a **Unipê**, onde concluí Análise e Desenvolvimento de Sistemas, e a **UEPB**, onde me formei em Ciência de Dados. No caminho, treinei na Fábrica de Software com Python, Django e Django REST Framework, e orientei os membros mais novos da equipe.
 
-**Aventuras.** No estágio da **UMTI**, construí dashboards no Metabase com indicadores de produtos e de faturamento, incluindo a comparação de preços entre estabelecimentos de João Pessoa. Na **SIAGOV**, criei fluxos de automação no n8n com IA para transformar documentos em Markdown e TXT e prepará-los para vetorização. E criei um sistema de recomendação de filmes com TF-IDF, similaridade de cosseno e Streamlit.
+**Aventuras.** No estágio da **UMTI**, construí dashboards no Metabase com indicadores de produtos e de faturamento, incluindo a comparação de preços entre estabelecimentos de João Pessoa. Na **SIAGOV**, criei fluxos de automação no n8n com IA para transformar documentos em Markdown e TXT e prepará-los para vetorização. E criei sistemas próprios: o **CineMatch**, de recomendação de filmes com TF-IDF, similaridade de cosseno e Streamlit, e o **Urbsense**, que prevê o risco de alagamento em João Pessoa com Random Forest.
 
 **Próxima missão.** Hoje treino SQL, estatística e Machine Learning enquanto construo três projetos de portfólio: BI, ML e deploy. Busco a minha primeira vaga como Analista de Dados, BI ou Cientista de Dados Júnior, e quem me der essa chance vai encontrar alguém que aprende na prática e gosta de entregar.
 
@@ -56,15 +56,15 @@
 | Habilidade | Ramo | Onde foi forjada |
 |---|---|---|
 | 🐍 **Python** | Magia dos Dados | Fábrica de Software e projeto de recomendação de filmes |
-| 🐼 **pandas** | Magia dos Dados | Projeto de recomendação de filmes |
-| 🔢 **NumPy e Matplotlib** | Magia dos Dados | Estudos de análise de dados, em prática |
-| 🤖 **scikit-learn** | Magia dos Dados | Estudos de Machine Learning |
+| 🐼 **pandas** | Magia dos Dados | Projetos CineMatch e Urbsense |
+| 🔢 **NumPy e Matplotlib** | Magia dos Dados | Projeto Urbsense e estudos de análise de dados |
+| 🤖 **scikit-learn** | Magia dos Dados | Projeto Urbsense (Random Forest) e estudos de Machine Learning |
 | 📊 **Metabase** | Grimório de BI | Estágio na UMTI e certificado da Udemy |
 | 📈 **Power BI** | Grimório de BI | Projeto Olist (em andamento) |
 | 📑 **Excel** | Grimório de BI | Nível intermediário |
 | 🔗 **Django REST** | Forja de Sistemas | Treinamento na Fábrica de Software |
 | ⚙️ **n8n** | Forja de Sistemas | Estágio na SIAGOV, com automação e IA |
-| 🖥️ **Streamlit** | Forja de Sistemas | Projeto de recomendação de filmes |
+| 🖥️ **Streamlit** | Forja de Sistemas | Projetos CineMatch e Urbsense |
 | 🌿 **Git e GitHub** | Forja de Sistemas | Todos os projetos ficam versionados |
 | 🎨 **HTML, CSS e JavaScript** | Forja de Sistemas | Projeto Tia Fatia |
 
@@ -76,12 +76,27 @@
 
 ## Projetos em destaque
 
-Dois artefatos para você conhecer o meu trabalho. Clique em um card para abrir o repositório.
+Três artefatos para você conhecer o meu trabalho. Clique em um card para abrir o repositório.
+
+<div align="center">
+  <a href="https://github.com/ClaudioCarv/Urbsense"><img src="assets/proj-urbsense.svg" alt="Urbsense: previsão de alagamentos em João Pessoa com Random Forest, dados em tempo real e mapa de risco" width="100%" /></a>
+</div>
+
+<p align="center">
+  <a href="https://github.com/ClaudioCarv/Urbsense"><img src="https://img.shields.io/badge/C%C3%B3digo-GitHub-0f1216?style=for-the-badge&logo=github&logoColor=E8DFC8" alt="Código do Urbsense no GitHub" /></a>
+  <a href="https://urbsense.streamlit.app/"><img src="https://img.shields.io/badge/Aplica%C3%A7%C3%A3o-ao%20vivo-0f1216?style=for-the-badge&logo=streamlit&logoColor=C9A227" alt="Urbsense no ar" /></a>
+</p>
 
 <div align="center">
   <a href="https://github.com/ClaudioCarv/CineMatch_Recommendations"><img src="assets/proj-cinematch.svg" alt="CineMatch: sistema de recomendação de filmes com TF-IDF e Streamlit" width="49%" /></a>
   <a href="https://github.com/ClaudioCarv/Tia_Fatia"><img src="assets/proj-tia-fatia.svg" alt="Tia Fatia: site de pizzaria com carrinho e acompanhamento de pedido" width="49%" /></a>
 </div>
+
+<p align="center">
+  CineMatch: <a href="https://github.com/ClaudioCarv/CineMatch_Recommendations">repositório</a> e <a href="https://recomendacaofilmes.streamlit.app/">aplicação ao vivo</a>
+  &nbsp;|&nbsp;
+  Tia Fatia: <a href="https://github.com/ClaudioCarv/Tia_Fatia">repositório</a>
+</p>
 
 ### Outros artefatos do inventário
 
@@ -109,6 +124,7 @@ Dois artefatos para você conhecer o meu trabalho. Clique em um card para abrir 
 
 **Missões concluídas**
 
+- ✅ **Urbsense:** previsão de alagamentos em João Pessoa com Random Forest, dados do tempo em tempo real, simulação de maré e mapa de risco em Streamlit ([repositório](https://github.com/ClaudioCarv/Urbsense) e [aplicação ao vivo](https://urbsense.streamlit.app/))
 - ✅ **CineMatch:** sistema de recomendação de filmes com TF-IDF, similaridade de cosseno e interface em Streamlit ([ver repositório](https://github.com/ClaudioCarv/CineMatch_Recommendations))
 - ✅ **Tia Fatia:** site de pizzaria criado em equipe no curso de desenvolvimento web ([ver repositório](https://github.com/ClaudioCarv/Tia_Fatia))
 - ✅ **Estágio na SIAGOV (2026):** fluxos de automação no n8n com IA para preparar documentos para vetorização
